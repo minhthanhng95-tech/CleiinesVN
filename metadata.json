@@ -1,0 +1,8 @@
+{
+  "name": "Locc@nPro V3 Super Assistant",
+  "description": "Siêu trợ lý phân tích & kiểm soát rủi ro dựa trên cấu hình LCPv3 (LocConPro). Trung thực, trực diện, nhanh gọn.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
